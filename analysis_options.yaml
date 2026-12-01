@@ -1,0 +1,5 @@
+linter:
+  rules:
+    - depend_on_referenced_packages
+    - directives_ordering
+    - prefer_final_locals

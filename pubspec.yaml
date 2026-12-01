@@ -1,0 +1,13 @@
+name: medical_document_core
+description: 纯 Dart 中文病历文本处理工具。输入已识别的病历文本，在本地完成文书类型识别、字段抽取和常见个人标识的规则遮盖，命令行以 UTF-8 JSON 输出结果。
+version: 0.1.0
+repository: https://github.com/Sunday1120/medical_document_core
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+executables:
+  medical_document_core:
+
+dev_dependencies:
+  test: ^1.31.0
