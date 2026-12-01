@@ -52,3 +52,7 @@ dart test
 ```
 
 Windows 和 Linux 的 GitHub Actions 配置见 `.github/workflows/ci.yml`。提交问题时请附 Dart 版本、运行命令、可复现的合成输入和期望输出。
+
+## 许可证
+
+源码采用 MIT 许可证。[许可证文本](LICENSE)
